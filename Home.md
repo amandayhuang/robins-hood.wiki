@@ -1,4 +1,4 @@
-Welcome to the robinhood wiki!
+# Robinhood Wiki
 
-1) MVP Checklist
-2) Schema
+### → 
+### → Schema
