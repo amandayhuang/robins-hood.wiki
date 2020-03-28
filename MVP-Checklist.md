@@ -23,7 +23,7 @@ Robinhood allows users to purchase and sell stocks, view performance of their po
 ![](http://ohmanda.com/robinhood/images/stock-summary.png)
 ## 3) Stock show page
 ### → Stock graph
-### → form to buy/sell shares
+### → Form to buy/sell shares
 
 ![](http://ohmanda.com/robinhood/images/show.png)
 ## 4) Watchlist
