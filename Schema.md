@@ -50,7 +50,8 @@
 | created_at | datetime
 | updated_at | datetime
 
-### `balance_change` (sum represents a user's available cash)
+### `balance_change` 
+sum represents a user's available cash
 | column_name | type | constraints | 
 | ------ | ------- | ------- |
 | id | integer | primary key |
