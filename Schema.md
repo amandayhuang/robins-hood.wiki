@@ -1,5 +1,3 @@
-# Schema
-
 users
 id
 email
