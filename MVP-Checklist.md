@@ -1,13 +1,18 @@
 Robinhood allows users to purchase and sell stocks, view performance of their portfolio, and search stocks.
 
-## 1) User accounts
+### 1) User accounts
 * User sign up
+
+![](http://ohmanda.com/robinhood/images/sign-up.png)
 * User sign in
 
+![](http://ohmanda.com/robinhood/images/sign-in.png)
 * User sign out
-* Demo login
-## 2) Home dashboard + user portfolio
 
-## 3) Stock show page
-## 4) Watchlist
-## 5) Stock search
+![](http://ohmanda.com/robinhood/images/sign-out.png)
+* Demo login
+### 2) Home dashboard + user portfolio
+
+### 3) Stock show page
+### 4) Watchlist
+### 5) Stock search
