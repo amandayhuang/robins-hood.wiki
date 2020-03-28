@@ -14,15 +14,16 @@ Robinhood allows users to purchase and sell stocks, view performance of their po
 ### Demo login
 
 ## 2) Home dashboard + user portfolio
-### Summary portfolio dashboard graph with day/week/month/year/all granularity
+### Summary portfolio dashboard graph 
+* with day/week/month/year/all granularity
 
 ![](http://ohmanda.com/robinhood/images/summary.png)
-###Portfolio stock detail
+### Portfolio stock detail
 
 ![](http://ohmanda.com/robinhood/images/stock-summary.png)
 ## 3) Stock show page
 ### Stock graph
-### Form to buy/sell shares
+* form to buy/sell shares
 
 ![](http://ohmanda.com/robinhood/images/show.png)
 ## 4) Watchlist
