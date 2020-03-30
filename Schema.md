@@ -60,3 +60,12 @@ sum represents a user's available cash
 | amount | float | not null |
 | created_at | datetime | not null |
 | updated_at | datetime  | not null |
+
+### `watches`
+| column_name | type | constraints |
+| ------ | ------- | ------- |
+| id | integer | not null, primary key |
+| stock_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
