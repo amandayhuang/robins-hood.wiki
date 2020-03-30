@@ -67,7 +67,7 @@ sum represents a user's available cash
 | id | integer | not null, primary key |
 | stock_id | integer | not null, foreign key |
 | user_id | integer | not null, foreign key |
-| deleted | boolean | default false |
+| deleted | boolean | not null, default false |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
