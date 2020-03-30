@@ -69,3 +69,6 @@ sum represents a user's available cash
 | user_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+| deleted_at | datetime | null |
+
+
