@@ -1,4 +1,4 @@
-{
+```{
   entities: {
     users: {
       1: {
@@ -51,4 +51,4 @@
     sellForm: ["Not Enough Shares"],
   },
   session: { currentUserId: 2 }
-}
+}```
