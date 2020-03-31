@@ -29,6 +29,24 @@
         ticker_name: "PYPL"  
       },
     },
+    trades: {
+      1: {
+        id: 1,
+        user_id: 3,
+        stock_id: 1,
+        quantity: 2,
+        price: 10.00,
+        total: 20.00,
+      },
+      2: {
+        id: 2,
+        user_id: 2,
+        stock_id: 2,
+        quantity: 5,
+        price: 20.00,
+        total: 100.00,
+      },
+    },
     watches: {
       1: {
         id: 1,
