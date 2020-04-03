@@ -1,4 +1,4 @@
-Robinhood allows users to purchase and sell stocks, view performance of their portfolio, and search stocks.
+Robin's Hood allows users to purchase and sell stocks of public figures, view performance of their portfolio, and search stocks.
 ## 1) Heroku Hosting
 ### Apr 6
 
