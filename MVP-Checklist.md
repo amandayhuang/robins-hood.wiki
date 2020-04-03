@@ -44,8 +44,8 @@ Robin's Hood allows users to purchase and sell stocks of public figures, view pe
 ## 6) Stock search (Apr 16, 1 day)
 
 ### → Autofill search persisted on top of page
+![](http://ohmanda.com/robinhood/images/search.png)
 
 ## 7) Production README (Apr 17, 0.5 days)
 
 
-![](http://ohmanda.com/robinhood/images/search.png)
