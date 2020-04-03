@@ -3,6 +3,8 @@
 | ------ | ------- | ------- |
 | id | integer | not null, primary key |
 | email | string | not null, unique, indexed |
+| first_name | string |  |
+| last_name | string |  |
 | password_digest | string | not null |
 | session_token | string | not null, unique, indexed |
 | created_at | datetime | not null |
