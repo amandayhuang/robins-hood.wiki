@@ -29,12 +29,12 @@ Sidebar
     StockBuyForm
     StockSellForm
 ```
-`login`
+`/login`
 ```
 SessionForm
 ```
 
-`signup`
+`/signup`
 ```
 SignupForm
 FinePrint
