@@ -7,6 +7,11 @@
 
 → `POST /api/users` create a new user
 
+### `session`
+→ `POST /api/session/` create new session
+
+→ `DELETE /api/session/` destroy session
+
 
 ### `stocks`
 → `GET /api/stocks` retrieve all stocks
