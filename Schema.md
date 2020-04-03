@@ -28,18 +28,6 @@
 | type (buy or sell) | string | not null |
 | quantity | integer | not null |
 | price | float | not null |
-| total | float | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-### `stock_prices`
-| column_name | type | constraints |
-| ------ | ------- | ------- |
-| id | integer | primary key |
-| stock_id | integer | foreign key, indexed |
-| price | float | not null |
-| start_date | datetime | not null |
-| end_date | datetime | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
