@@ -27,3 +27,8 @@
 → `POST /api/stocks/:id/watches` watch a stock
 
 → `DELETE /api/stocks/:id/watches` unwatch a stock
+
+### `balance_changes`
+→ `GET /api/balance-changes` get balance changes
+
+→ `POST /api/balance-changes` add a balance change
