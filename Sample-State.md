@@ -56,6 +56,7 @@
     last_name: huang,
     email: amanda@robinhood.com,
     tradeIds: [1,2],
-    watchIds: [3,4]
+    watchIds: [3,4],
+    cash_balance: 100.00
   }
 } 
