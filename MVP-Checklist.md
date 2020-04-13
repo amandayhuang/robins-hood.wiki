@@ -30,7 +30,6 @@ Robin's Hood allows users to purchase and sell stocks of public figures, view pe
 
 * Graph summarizing portfolio performance and sidebar with individual stock performance
 ### → Summary portfolio dashboard graph 
-* with day/week/month/year/all granularity
 
 ![](http://ohmanda.com/robinhood/images/summary.png)
 ### → Portfolio stock detail
