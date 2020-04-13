@@ -24,7 +24,7 @@
 | ------ | ------- | ------- |
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key, indexed |
-| stock_id| integer | not null, foreign key, indexed |
+| ticker_name | string | not null, foreign key, indexed |
 | type (buy or sell) | string | not null |
 | quantity | integer | not null |
 | price | float | not null |
@@ -35,6 +35,7 @@
 | column_name | type | constraints |
 | ------ | ------- | ------- |
 | id | integer | not null, primary key |
+| user_id | integer | not null, foreign key, indexed |
 | type (in, out) | string | not null
 | amount | float | not null |
 | created_at | datetime | not null |
